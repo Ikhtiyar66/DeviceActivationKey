@@ -16,5 +16,11 @@
         "key": "wMDHTADFwttL",
         "expirydate": "30-12-2027",
         "Allowoffline": true
+    },
+   {
+        "device_id": "7a9e0fa3dedf665a",
+        "key": "Samsung",
+        "expirydate": "30-12-2027",
+        "Allowoffline": true
     } 
 ]
