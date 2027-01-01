@@ -15,6 +15,6 @@
         "device_id": "81ac437982ff9410",
         "key": "wMDHTADFwttL",
         "expirydate": "30-12-2027",
-        "Allowoffline": false
+        "Allowoffline": true
     } 
 ]
